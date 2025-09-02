@@ -20,7 +20,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} antialiased  lg:w-[1200px] p-4`}>
+      <body
+        className={`${inter.className} antialiased  lg:w-[1200px] p-4 m-auto`}
+      >
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
